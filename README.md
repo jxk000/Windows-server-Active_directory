@@ -70,15 +70,15 @@ Zrealizowany zakres obejmuje:
 1. Umieszczono obie maszyny wirtualne we wspólnej sieci wewnętrznej VirtualBox (`intnet`).
 2. Na stacji Windows 11 wskazano kontroler domeny (`192.168.10.10`) jako jedyny serwer DNS oraz skonfigurowano statyczny adres IP `192.168.10.20/24`.
 
-![Konfiguracja serwera DNS na stacji Windows 11](screenshots/windows11-wskazanie-domeny2.jpg)
+![Konfiguracja serwera DNS na stacji Windows 11](screenshots/windows11-wskazanie-domeny2.png)
 
 3. Zweryfikowano łączność sieciową i rozwiązywanie nazw (`ping krogas.local`, `Test-NetConnection` na port 53 oraz `nslookup krogas.local`).
 
-![Pomyślny test rozwiązywania nazwy i łączności z domeną krogas.local](screenshots/windows11-wskazanie-domeny3test.jpg)
+![Pomyślny test rozwiązywania nazwy i łączności z domeną krogas.local](screenshots/windows11-wskazanie-domeny3test.png)
 
 4. Dołączono stację `DESKTOP-01` do domeny `krogas.local` poprzez `sysdm.cpl`, wykonano restart i potwierdzono logowanie poświadczeniami domenowymi.
 
-![Pomyślne dołączenie stacji DESKTOP-01 do domeny krogas.local](screenshots/windows11-zmiana-nazwy-komputera2.jpg)
+![Pomyślne dołączenie stacji DESKTOP-01 do domeny krogas.local](screenshots/windows11-zmiana-nazwy-komputera2.png)
 
 5. Przywrócono aktywność **Zapory Windows Defender** na wszystkich profilach (`Domain`, `Private`, `Public`) i potwierdzono ciągłość działania usług.
 
