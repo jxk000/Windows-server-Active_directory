@@ -61,7 +61,7 @@ Zrealizowany zakres obejmuje:
 2. Przeprowadzono promocję serwera do kontrolera domeny (*Promote this server to a domain controller*).
 3. Utworzono nowy las (*Add a new forest*) z domeną główną **`krogas.local`**, zdefiniowano hasło trybu awaryjnego **DSRM** i zaakceptowano domyślne ścieżki bazy `NTDS`, logów oraz `SYSVOL`.
 
-![Promowanie serwera Server01 do roli kontrolera domeny krogas.local](screenshots/promowanie%20serwera%20do%20kontrolera%20domeny1.png)
+![Promowanie serwera Server01 do roli kontrolera domeny krogas.local](screenshots/promowanie-serwera-do-kontrolera-domeny1.png)
 
 4. Po automatycznym restarcie zweryfikowano poprawność logowania na konto domenowe `KROGAS\Administrator` oraz dostępność konsol *Active Directory Users and Computers*, *DNS Manager* i *Group Policy Management*.
 
@@ -70,15 +70,15 @@ Zrealizowany zakres obejmuje:
 1. Umieszczono obie maszyny wirtualne we wspólnej sieci wewnętrznej VirtualBox (`intnet`).
 2. Na stacji Windows 11 wskazano kontroler domeny (`192.168.10.10`) jako jedyny serwer DNS oraz skonfigurowano statyczny adres IP `192.168.10.20/24`.
 
-![Konfiguracja serwera DNS na stacji Windows 11](screenshots/windows11-wskazanie%20domeny2.jpg)
+![Konfiguracja serwera DNS na stacji Windows 11](screenshots/windows11-wskazanie-domeny2.jpg)
 
 3. Zweryfikowano łączność sieciową i rozwiązywanie nazw (`ping krogas.local`, `Test-NetConnection` na port 53 oraz `nslookup krogas.local`).
 
-![Pomyślny test rozwiązywania nazwy i łączności z domeną krogas.local](screenshots/windows11-wskazanie%20domeny3test.jpg)
+![Pomyślny test rozwiązywania nazwy i łączności z domeną krogas.local](screenshots/windows11-wskazanie-domeny3test.jpg)
 
 4. Dołączono stację `DESKTOP-01` do domeny `krogas.local` poprzez `sysdm.cpl`, wykonano restart i potwierdzono logowanie poświadczeniami domenowymi.
 
-![Pomyślne dołączenie stacji DESKTOP-01 do domeny krogas.local](screenshots/windows11-zmiana%20nazwy%20komputera2.jpg)
+![Pomyślne dołączenie stacji DESKTOP-01 do domeny krogas.local](screenshots/windows11-zmiana-nazwy-komputera2.jpg)
 
 5. Przywrócono aktywność **Zapory Windows Defender** na wszystkich profilach (`Domain`, `Private`, `Public`) i potwierdzono ciągłość działania usług.
 
