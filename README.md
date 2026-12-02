@@ -94,7 +94,7 @@ Zrealizowany zakres obejmuje:
    * Utworzono konta użytkowników domenowych w odpowiednich działach (m.in. `wojtek.dzialowy` w `HR_departament` oraz konto w `IT_departament` przypisane do `DESKTOP-01`) z wymuszeniem zmiany hasła przy pierwszym logowaniu (*User must change password at next logon*).
    * Przetestowano proces pierwszego logowania na stacji roboczej Windows 11, a także procedury resetowania haseł i odblokowywania kont.
 
-   ![Wymuszenie zmiany hasła przy pierwszym logowaniu na stacji Windows 11](screenshots/OU_logowanie_do_stacji_roboczej.jpg)
+   ![Wymuszenie zmiany hasła przy pierwszym logowaniu na stacji Windows 11](screenshots/OU_logowanie_do_stacji_roboczej.png)
 
 3. **Polityka haseł i blokady kont (GPO — `Default Domain Policy`):**
    * W konsoli *Group Policy Management Editor* (`gpmc.msc`) skonfigurowano domenową politykę haseł (*Password Policy*): wymuszono minimalną długość hasła **`10` znaków** oraz wymagania złożoności (*Password must meet complexity requirements: Enabled*).
