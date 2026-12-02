@@ -136,7 +136,7 @@ Podczas wdrażania i łączenia stacji klienckiej z domeną wystąpiło kilka re
 * [x] Instalacja i konfiguracja początkowa Windows Server 2022 (`Server01`)
 * [x] Wdrożenie Active Directory Domain Services (AD DS) i DNS (`krogas.local`)
 * [x] Diagnostyka sieciowa i dołączenie stacji klienckiej Windows 11 Pro (`DESKTOP-01`) do domeny
-* [ ] Zbudowanie struktury jednostek organizacyjnych (OU) oraz automatyzacja zakładania użytkowników i grup w **PowerShell** (import z CSV)
-* [ ] Wdrożenie zasad grupy (**GPO**) — polityka haseł, ograniczenia dla użytkowników, standaryzacja środowiska
-* [ ] Konfiguracja serwera plików, uprawnień NTFS/Share (z ABE) oraz automatycznego mapowania dysków sieciowych przez GPO
+* [x] Zbudowanie struktury jednostek organizacyjnych (OU), grup zabezpieczeń oraz zakładanie i obsługa kont użytkowników
+* [x] Wdrożenie domenowej polityki haseł i blokady kont (**GPO — Default Domain Policy**)
+* [ ] Rozszerzenie **GPO** o mapowanie dysków sieciowych (uprawnienia NTFS/Share) oraz blokowanie nośników USB
 * [ ] Instalacja roli **DHCP** oraz konfiguracja strefy wyszukiwania wstecznego DNS (Reverse Lookup Zone)
