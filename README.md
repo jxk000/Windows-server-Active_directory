@@ -82,6 +82,29 @@ Zrealizowany zakres obejmuje:
 
 5. Przywrócono aktywność **Zapory Windows Defender** na wszystkich profilach (`Domain`, `Private`, `Public`) i potwierdzono ciągłość działania usług.
 
+### Etap 4: Struktura OU, zarządzanie kontami i polityka bezpieczeństwa (GPO)
+
+1. **Jednostki organizacyjne (OU) i grupy zabezpieczeń:**
+   * W konsoli *Active Directory Users and Computers* (`dsa.msc`) utworzono główną jednostkę organizacyjną **`Krogas`** z podziałem na działy i zasoby: `IT_departament`, `HR_departament`, `SALES_departament` oraz `workstations`.
+   * Przeniesiono stację roboczą `DESKTOP-01` do dedykowanego OU `workstations` i przygotowano grupy zabezpieczeń (*Security Groups*).
+
+   ![Struktura jednostek organizacyjnych OU w Active Directory](screenshots/OU_hierarchia.png)
+
+2. **Zakładanie kont użytkowników i zarządzanie dostępem:**
+   * Utworzono konta użytkowników domenowych w odpowiednich działach (m.in. `wojtek.dzialowy` w `HR_departament` oraz konto w `IT_departament` przypisane do `DESKTOP-01`) z wymuszeniem zmiany hasła przy pierwszym logowaniu (*User must change password at next logon*).
+   * Przetestowano proces pierwszego logowania na stacji roboczej Windows 11, a także procedury resetowania haseł i odblokowywania kont.
+
+   ![Wymuszenie zmiany hasła przy pierwszym logowaniu na stacji Windows 11](screenshots/OU_logowanie_do_stacji_roboczej.jpg)
+
+3. **Polityka haseł i blokady kont (GPO — `Default Domain Policy`):**
+   * W konsoli *Group Policy Management Editor* (`gpmc.msc`) skonfigurowano domenową politykę haseł (*Password Policy*): wymuszono minimalną długość hasła **`10` znaków** oraz wymagania złożoności (*Password must meet complexity requirements: Enabled*).
+
+   ![Konfiguracja polityki haseł w Default Domain Policy](screenshots/Ustawianie_dlugosci_hasel_dla_wszystkich_uzytkownikow.png)
+
+   * Skonfigurowano politykę blokady kont (*Account Lockout Policy*): blokada konta po **`3` nieudanych próbach logowania** na czas **`30` minut**, a następnie zweryfikowano jej działanie i procedurę odblokowywania konta.
+
+   ![Konfiguracja blokady konta po 3 nieudanych próbach logowania](screenshots/blokowanie_uzytkownika_po_blednych3_logowaniach.png)
+   
 ## 4. Troubleshooting — napotkane problemy i ich rozwiązania
 
 Podczas wdrażania i łączenia stacji klienckiej z domeną wystąpiło kilka realnych problemów diagnostycznych, które zostały krok po kroku zidentyfikowane i usunięte:
